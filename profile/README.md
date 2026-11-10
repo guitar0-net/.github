@@ -13,7 +13,8 @@ Free and open-source web-platform in order to help people learn how to play on g
 <div align="center">
   <a href="https://guitar0.net">Website</a> &nbsp;•&nbsp;
   <a href="https://api.guitar0.net/api/v1/docs/redoc/">Backend</a> &nbsp;•&nbsp;
-  <a href="">Mobile app (soon)</a>
+  <a href="https://github.com/guitar0-net/mobile">Mobile app</a> &nbsp;•&nbsp;
+  <a href="https://github.com/guitar0-net/tgbot">Telegram bot</a>
 </div>
 
 ---
